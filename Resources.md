@@ -7,6 +7,8 @@ The intent of this page is to gather all resources that were, or could be, refer
 * COVID-19 Impact on Society: [[LINK]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3567837)
 * Global Economic Impact of COVID-19: [[LINK]](https://www.neaman.org.il/EN/Files/Global%20Economic%20Impact%20of%20COVID-19_20200322163553.399.pdf)
 
+* COVID-19 Influence on Death Statistics: [[LINK]](https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2767980)
+
 ## Medical
 
 ## Mechine Learning
