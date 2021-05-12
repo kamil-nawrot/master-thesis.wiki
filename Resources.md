@@ -7,7 +7,7 @@ The intent of this page is to gather all resources that were, or could be, refer
 * COVID-19 Impact on Society: [[LINK]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3567837)
 * Global Economic Impact of COVID-19: [[LINK]](https://www.neaman.org.il/EN/Files/Global%20Economic%20Impact%20of%20COVID-19_20200322163553.399.pdf)
 * COVID-19 Influence on Death Statistics: [[LINK]](https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2767980)
-* COVID-19 Testing Methods Review [[LINK]][https://link.springer.com/article/10.1007/s00216-020-02889-x/]
+* COVID-19 Testing Methods Review [[LINK]](https://link.springer.com/article/10.1007/s00216-020-02889-x/)
 
 
 ## Medical
